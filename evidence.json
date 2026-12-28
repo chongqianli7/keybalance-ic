@@ -1,0 +1,175 @@
+{
+  "network": "Studionet",
+  "address": "0xdf07f528d254852b6CD8102BF5e2500b8a7Ed726",
+  "key": "0x6eb7773c133371ee192c2ce1ebac6682d922b3b6/1",
+  "deployment": {
+    "hash": "0x0dac89d3515610cef12afae3ed1d2c43bfd3a96c7a9fcb36f8a70e5c4028b098",
+    "status": "FINALIZED",
+    "result": "FINISHED_WITH_RETURN",
+    "sender": "0x6Eb7773c133371ee192c2ce1ebac6682D922b3b6"
+  },
+  "steps": [
+    {
+      "fn": "design",
+      "args": [
+        1,
+        "Ease of finding books in the library"
+      ],
+      "sender": "0x6Eb7773c133371ee192c2ce1ebac6682D922b3b6",
+      "hash": "0xd1b5a5d5de878b2fa0324070b20879c6a59d854a4d3361a8474056a192536a94",
+      "status": "FINALIZED",
+      "result": "FINISHED_WITH_RETURN",
+      "state": {
+        "high": "Ease of finding books in the library",
+        "items": [],
+        "sealed": false,
+        "count": 0,
+        "sum": 0,
+        "bins": {}
+      }
+    },
+    {
+      "fn": "item",
+      "args": [
+        "0x6eb7773c133371ee192c2ce1ebac6682d922b3b6/1",
+        0,
+        "I find the books I need with ease."
+      ],
+      "sender": "0x6Eb7773c133371ee192c2ce1ebac6682D922b3b6",
+      "hash": "0xf0b452ab7c08eabd08f6c99fdb361c1c8f796110b0bb9dc5c823d5b250e1c2d9",
+      "status": "FINALIZED",
+      "result": "FINISHED_WITH_RETURN",
+      "state": {
+        "high": "Ease of finding books in the library",
+        "items": [
+          [
+            "I find the books I need with ease.",
+            "DIRECT"
+          ]
+        ],
+        "sealed": false,
+        "count": 0,
+        "sum": 0,
+        "bins": {}
+      }
+    },
+    {
+      "fn": "item",
+      "args": [
+        "0x6eb7773c133371ee192c2ce1ebac6682d922b3b6/1",
+        1,
+        "Locating the books I want is difficult for me."
+      ],
+      "sender": "0x6Eb7773c133371ee192c2ce1ebac6682D922b3b6",
+      "hash": "0x43fd754b7a4b9872483e682ea6a05fdc02f17bcbf4f38d8f728475052ca06336",
+      "status": "FINALIZED",
+      "result": "FINISHED_WITH_RETURN",
+      "state": {
+        "high": "Ease of finding books in the library",
+        "items": [
+          [
+            "I find the books I need with ease.",
+            "DIRECT"
+          ],
+          [
+            "Locating the books I want is difficult for me.",
+            "REVERSE"
+          ]
+        ],
+        "sealed": false,
+        "count": 0,
+        "sum": 0,
+        "bins": {}
+      }
+    },
+    {
+      "fn": "seal",
+      "args": [
+        "0x6eb7773c133371ee192c2ce1ebac6682d922b3b6/1",
+        2
+      ],
+      "sender": "0x6Eb7773c133371ee192c2ce1ebac6682D922b3b6",
+      "hash": "0xf30fff1b979acff2db2694e882719d16e225093feea8de621d763ac704872712",
+      "status": "FINALIZED",
+      "result": "FINISHED_WITH_RETURN",
+      "state": {
+        "high": "Ease of finding books in the library",
+        "items": [
+          [
+            "I find the books I need with ease.",
+            "DIRECT"
+          ],
+          [
+            "Locating the books I want is difficult for me.",
+            "REVERSE"
+          ]
+        ],
+        "sealed": true,
+        "count": 0,
+        "sum": 0,
+        "bins": {}
+      }
+    },
+    {
+      "fn": "respond",
+      "args": [
+        "0x6eb7773c133371ee192c2ce1ebac6682d922b3b6/1",
+        "51"
+      ],
+      "sender": "0x93f6c2B3EFD330D7450655b1bC56779acD9B4878",
+      "hash": "0x1d68215e8d08652cec2d32945a7a4fa63cb8dafab710929b9899d80d0e4d6f52",
+      "status": "FINALIZED",
+      "result": "FINISHED_WITH_RETURN",
+      "state": {
+        "high": "Ease of finding books in the library",
+        "items": [
+          [
+            "I find the books I need with ease.",
+            "DIRECT"
+          ],
+          [
+            "Locating the books I want is difficult for me.",
+            "REVERSE"
+          ]
+        ],
+        "sealed": true,
+        "count": 1,
+        "sum": 10,
+        "bins": {
+          "10": 1
+        }
+      }
+    },
+    {
+      "fn": "respond",
+      "args": [
+        "0x6eb7773c133371ee192c2ce1ebac6682d922b3b6/1",
+        "24"
+      ],
+      "sender": "0xEfc76Dc3EdabaA1DbfD2B850d84E405861793b19",
+      "hash": "0x9ac2865d86973f983008a4be9b50b8867019a7cd2b75265419b72d683b9ebca3",
+      "status": "FINALIZED",
+      "result": "FINISHED_WITH_RETURN",
+      "state": {
+        "high": "Ease of finding books in the library",
+        "items": [
+          [
+            "I find the books I need with ease.",
+            "DIRECT"
+          ],
+          [
+            "Locating the books I want is difficult for me.",
+            "REVERSE"
+          ]
+        ],
+        "sealed": true,
+        "count": 2,
+        "sum": 14,
+        "bins": {
+          "4": 1,
+          "10": 1
+        }
+      }
+    }
+  ]
+}
